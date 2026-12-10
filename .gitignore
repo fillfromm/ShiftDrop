@@ -5,6 +5,3 @@ build/
 *.xcodeproj/xcuserdata/
 xcuserdata/
 DerivedData/
-
-# Личные данные LinkedIn Coach
-coach/
